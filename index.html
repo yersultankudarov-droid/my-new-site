@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Luxury Apple Store</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:black;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* VIDEO BACKGROUND */
+
+.video-bg{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+}
+
+.overlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.65);
+  z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 60px;
+  position:fixed;
+  width:100%;
+  top:0;
+  backdrop-filter:blur(12px);
+  z-index:1000;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#999;
+}
+
+/* HERO */
+
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:80px;
+  font-weight:700;
+  margin-bottom:20px;
+  animation:fade 1.2s ease;
+}
+
+.hero p{
+  color:#d1d5db;
+  font-size:22px;
+  max-width:700px;
+  margin-bottom:35px;
+  animation:fade 1.5s ease;
+}
+
+.hero button{
+  padding:18px 38px;
+  border:none;
+  border-radius:18px;
+  background:white;
+  color:black;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+  font-weight:bold;
+}
+
+.hero button:hover{
+  transform:scale(1.08);
+  background:#d4d4d4;
+}
+
+/* PRODUCTS */
+
+.products{
+  padding:100px 50px;
+  backdrop-filter:blur(10px);
+}
+
+.section-title{
+  text-align:center;
+  font-size:50px;
+  margin-bottom:70px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:35px;
+}
+
+.card{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:30px;
+  overflow:hidden;
+  transition:0.4s;
+  backdrop-filter:blur(15px);
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+}
+
+.card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:25px;
+}
+
+.card h2{
+  margin-bottom:10px;
+}
+
+.price{
+  margin:20px 0;
+  font-size:28px;
+  color:#fff;
+}
+
+.buy-btn{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:14px;
+  background:white;
+  color:black;
+  font-size:16px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:40px;
+  color:#9ca3af;
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- VIDEO -->
+
+<video autoplay muted loop playsinline class="video-bg">
+  <source src="https://cdn.coverr.co/videos/coverr-typing-on-a-smartphone-1562016877838?download=1080p" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- NAVBAR -->
+
+<nav>
+  <div class="logo">APPLE LUXE</div>
+
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Store</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <h1>iPhone 17 Pro</h1>
+
+  <p>
+    Experience the future with premium Apple devices,
+    luxury design and next generation technology.
+  </p>
+
+  <button onclick="shopNow()">
+    Explore Collection
+  </button>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products">
+
+  <h1 class="section-title">Featured Products</h1>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h2>iPhone 17 Pro Max</h2>
+
+        <p>Luxury titanium smartphone.</p>
+
+        <div class="price">$1499</div>
+
+        <button class="buy-btn">Buy Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h2>Apple Watch Ultra</h2>
+
+        <p>Powerful smart wearable.</p>
+
+        <div class="price">$799</div>
+
+        <button class="buy-btn">Buy Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h2>AirPods Max</h2>
+
+        <p>Premium spatial audio.</p>
+
+        <div class="price">$599</div>
+
+        <button class="buy-btn">Buy Now</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Apple Luxe Store
+</footer>
+
+<script>
+
+function shopNow(){
+  alert("Welcome to Apple Luxe 🚀");
+}
+
+</script>
+
+</body>
+</html>
